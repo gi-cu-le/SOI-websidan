@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOI - Hemtjänst & Städning</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Huvudsektion -->
+    <header>
+        <h1>SOI - Hemtjänst och Städning</h1>
+        <p>Verksam i [Din Stad]</p>
+    </header>
+
+    <!-- Tjänster -->
+    <section id="services">
+        <h2>Våra Tjänster</h2>
+        <ul>
+            <li>Hemtjänst - 200 SEK/timme</li>
+            <li>Städning - 150 SEK/timme</li>
+        </ul>
+    </section>
+
+    <!-- Kontaktformulär -->
+    <section id="contact">
+        <h2>Kontakta Oss</h2>
+        <form id="contact-form">
+            <label for="name">Namn:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">E-post:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="message">Meddelande:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            
+            <button type="submit">Skicka Meddelande</button>
+        </form>
+    </section>
+
+    <!-- Bokningsformulär -->
+    <section id="booking">
+        <h2>Boka Tjänst</h2>
+        <form id="booking-form">
+            <label for="service-type">Välj tjänst:</label>
+            <select id="service-type">
+                <option value="hemtjanst">Hemtjänst</option>
+                <option value="stadning">Städning</option>
+            </select>
+            
+            <label for="date">Datum:</label>
+            <input type="date" id="date" required>
+            
+            <label for="time">Tid:</label>
+            <input type="time" id="time" required>
+            
+            <button type="submit">Boka</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2024 SOI - Alla rättigheter förbehållna.</p>
+    </footer>
+</body>
+</html>
